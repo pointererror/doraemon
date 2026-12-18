@@ -90,7 +90,7 @@ attachAdmin({
                     loaded: true,
                     dialogue: {
                         question: '列表按创建时间排序吗？',
-                        answer: '默认按创建时间倒序排列。',
+                        answer: '按最新创建时间倒序排列。',
                     },
                 }
             case 'result':
