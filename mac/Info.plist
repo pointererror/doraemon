@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>local.feishu-codex.Doraemon</string>
+<key>CFBundleExecutable</key><string>Doraemon</string>
+<key>CFBundleName</key><string>Doraemon</string>
+<key>CFBundleDisplayName</key><string>Doraemon</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>4</string>
+<key>CFBundleShortVersionString</key><string>1.3</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>LSUIElement</key><true/>
+<key>CFBundleIconFile</key><string>Doraemon</string>
+<key>NSDocumentsFolderUsageDescription</key><string>读取本机 feishu-bot 项目并运行已配对的机器人服务。</string>
+</dict></plist>

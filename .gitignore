@@ -1,0 +1,10 @@
+node_modules/
+.env*
+*.sqlite*
+*.log
+.DS_Store
+dist/
+*.env
+*.sha256
+*.dmg
+*.zip

@@ -1,0 +1,34 @@
+{
+  "name": "feishu-codex-bridge",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.14"
+  },
+  "scripts": {
+    "setup": "zsh scripts/setup.sh",
+    "start": "node src/service.ts",
+    "mcp": "node src/mcp.ts",
+    "test": "node --test test/*.test.ts",
+    "check": "tsc --noEmit",
+    "probe": "node src/probe.ts",
+    "private": "node src/private-service.ts",
+    "build": "npm run mac:build",
+    "mac:build": "zsh mac/build.sh",
+    "mac:verify": "dist/Doraemon.app/Contents/MacOS/Doraemon --verify",
+    "mac:panel": "dist/Doraemon.app/Contents/MacOS/Doraemon --verify-panel"
+  },
+  "dependencies": {
+    "@larksuiteoapi/node-sdk": "^1.77.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "marked": "^18.4.2",
+    "ws": "^8.23.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/ws": "^8.18.2",
+    "prettier": "^3.10.3",
+    "typescript": "^7.0.2"
+  }
+}
